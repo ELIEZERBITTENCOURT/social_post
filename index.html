@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Social Post</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Feed Social</h1>
+            <p>Compartilhe suas ideias com o mundo!</p>
+        </div>
+
+        <div class="post-creator">
+            <h2>✍️ Criar Post</h2>
+            <textarea id="postContent" placeholder="No que você está pensando?"></textarea>
+            <button class="btn-publish" onclick="publishPost()">Publicar</button>
+        </div>
+
+        <div class="feed" id="feed">
+            <div class="empty-state">
+                <p>Nenhum post ainda. Seja o primeiro a publicar!</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal-overlay" id="deleteModal">
+        <div class="modal">
+            <div class="modal-header">
+                <div class="modal-icon">🗑️</div>
+                <div class="modal-title">
+                    <h3>Excluir Post</h3>
+                    <p>Esta ação não pode ser desfeita</p>
+                </div>
+            </div>
+            <div class="modal-actions">
+                <button class="btn-modal btn-cancel" onclick="closeDeleteModal()">Cancelar</button>
+                <button class="btn-modal btn-delete" onclick="confirmDelete()">Excluir</button>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
